@@ -517,7 +517,7 @@ rhel7stig_shell_session_timeout:
 #### RHEL-07-040320 | All network connections associated with SSH traffic must terminate at the end of the session or after 10 minutes of inactivity, except to fulfill documented and validated mission requirements. Timeout value is in seconds. (60 seconds * 10 = 600)
 `rhel7stig_ssh_session_timeout: 600`
 
-##### RHEL-07-020260<br>Configure regular automatic package updates using yum-cron<br>update_cmd options:<br>default                            = yum upgrade<br>security                           = yum --security upgrade<br>security-severity:Critical         = yum --sec-severity=Critical upgrade<br>minimal                            = yum --bugfix upgrade-minimal<br>minimal-security                   = yum --security upgrade-minimal<br>minimal-security-severity:Critical =  --sec-severity=Critical upgrade-minimal
+#### RHEL-07-020260<br>Configure regular automatic package updates using yum-cron<br>update_cmd options:<br>default                            = yum upgrade<br>security                           = yum --security upgrade<br>security-severity:Critical         = yum --sec-severity=Critical upgrade<br>minimal                            = yum --bugfix upgrade-minimal<br>minimal-security                   = yum --security upgrade-minimal<br>minimal-security-severity:Critical =  --sec-severity=Critical upgrade-minimal
 ````
 rhel7stig_auto_package_updates_enabled: no
 rhel7stig_auto_package_updates:
