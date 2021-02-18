@@ -576,13 +576,13 @@ rhel7stig_audit_disk_size_query: "[?mount=='{{ rhel7stig_audit_part }}'].size_to
 #### RHEL-07-030350
 `rhel7stig_auditd_mail_acct: root`
 
-##### RHEL-07-020630
+#### RHEL-07-020630
 `rhel7stig_homedir_mode: g-w,o-rwx`
 
-##### RHEL-07-031000
+#### RHEL-07-031000
 `rhel7stig_log_aggregation_server: logagg.example.com`
 
-##### RHEL-07-040180<br>Whether the system should be using LDAP for authentication
+#### RHEL-07-040180<br>Whether the system should be using LDAP for authentication
 ````
 rhel7stig_auth_settings:
     use_ldap: yes
