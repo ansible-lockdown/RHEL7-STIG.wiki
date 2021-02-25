@@ -634,22 +634,22 @@ rhel_07_040600_dns_servers:
 #### Control OL-07-021031<br>This control sets all world writable files to be owned by root. To conform to STIG standard all world-writable files must be owned by root or another system account. With this toggle off it will list all world-writable files not owned by system accounts
 `ol7stig_world_write_files_owner_root: false`
 
-#### how to get audit files onto host options<br>options are git/copy/get_url
+#### how to get audit files onto host options
+#### options are git/copy/get_url
+'rhel7stig_audit_content: git'
+
+#### git
 ````
-rhel7stig_audit_content: git
-rhel7stig_audit_file_git: "git@github.com:uk-bolly/{{ benchmark }}-AUDIT.git"
+rhel7stig_audit_file_git: "https://github.com/ansible-lockdown/{{ benchmark }}-Audit.git"
+rhel7stig_audit_git_version: main
 ````
 #### copy:
-````
-rhel7stig_audit_content: copy
-rhel7stig_audit_local_copy: "/goss/audit/{{ benchmark }}-AUDIT"
-````
+`#rhel7stig_audit_local_copy: "some path to copy from"`
+
 #### get_url:
-````
-rhel7stig_audit_content: get_url
-rhel7stig_audit_files_url: "/goss/audit/{{ benchmark }}-AUDIT"
-rhel7stig_audit_files: "/vagrant/{{ benchmark }}-Audit/"
-````
+`#rhel7stig_audit_files_url: "some url maybe s3?"`
+
+`rhel7stig_audit_files: "/var/tmp/{{ benchmark }}-Audit/"`
 
 #### audit controls
 ````
@@ -662,13 +662,14 @@ goss_version:
 #goss_checksum: "checksum_{{ goss_version }}"
 goss_path: /usr/local/bin/
 goss_bin: "{{ goss_path }}goss"
+goss_format: documentation
 goss_url: "https://github.com/aelsabbahy/goss/releases/download/{{ goss_version.release }}/goss-linux-amd64"
 ````
 #### Goss tests information
 ````
-goss_audit_dir: "/vagrant/{{ benchmark }}-Audit/"
+goss_audit_dir: "/var/tmp/{{ benchmark }}-Audit/"
 goss_file: "{{ goss_audit_dir }}goss.yml"
-goss_vars_path: "{{ goss_audit_dir }}/vars/stig.yml"
+goss_vars_path: "{{ goss_audit_dir }}/vars/{{ ansible_hostname }}.yml"
 goss_out_dir: '/var/tmp'
 pre_audit_outfile: "{{ goss_out_dir }}/pre_remediation_scan"
 post_audit_outfile: "{{ goss_out_dir }}/post_remediation_scan"
