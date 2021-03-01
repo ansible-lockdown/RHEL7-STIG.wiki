@@ -1,1 +1,4 @@
-Welcome to the RHEL7-STIG wiki!
+Welcome to the RHEL7-STIG wiki!       
+
+
+RHEL7
