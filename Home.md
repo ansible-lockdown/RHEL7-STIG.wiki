@@ -8,10 +8,10 @@ based on DISA STIG compliant (Jan 2021).
 
 Set of configuration files and directories to audit STIG of RHEL/CentOS 7 servers This is configured in a directory structure level. This could do with further testing but sections 1.x should be complete Goss is run based on the goss.yml file in the top level directory. This specifies the configuration.
 ### Usage
-You must have goss available to your host you would like to test.
+You must have goss available to your host in order to test.
 You must have sudo/root access to the system as some commands require privilege information.
 Assuming you have already clone this repository you can run goss from where you wish.
 
-This also works alongside the Ansible Lockdown RHEL7-STIG role
+This also works alongside the **Ansible Lockdown RHEL7-STIG** role
 Which will perform the following related tasks: **install**, **audit**, **remediate**, **audit**
 
