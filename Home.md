@@ -19,8 +19,7 @@ Which will perform the following related tasks: **install**, **audit**, **remedi
 
 
 
-The Red Hat Enterprise Linux 7 (RHEL7) Security Technical Implementation Guide (STIG) is published as a tool to improve the security of the Department of Defense (DoD) information systems. The requirements were developed from the General Purpose Operating System Security Requirements Guide (GPOS SRG).
-The vulnerabilities discussed in this document are applicable to RHEL 7 Desktop and Server installations. This document is meant for use in conjunction with the Enclave, Network Infrastructure, Secure Remote Computing, and appropriate application STIGs.
+
 
 
 
